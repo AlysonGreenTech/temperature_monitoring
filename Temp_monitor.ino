@@ -9,7 +9,7 @@
 const char* ssid     = "Temp Monitor";
 const char* password = "Morgan123";
 
-// 
+// this is the webserver
 ESP8266WebServer server(80); // Port 80 for HTTP
 
 //Website outline
